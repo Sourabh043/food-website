@@ -26,7 +26,7 @@ A simple food ordering/showcase website built using **PHP (hardcoded)** and **My
 
 ### 2. Clone or Download Project
 ```bash
-git clone https://github.com/your-username/food-website.git
+git clone https://github.com/Sourabh043/food-website.git
 
 Or download ZIP and extract.
 
@@ -42,7 +42,7 @@ Go to Import → choose database/opd.sql → click Go.
 
 6. Run the Project
 
-Start Apache and MySQL in XAMPP/WAMP/MAMP.
+Start Apache and MySQL in XAMPP.
 
 Visit: in browser
 
